@@ -19,8 +19,8 @@
 #ifndef ___SAMSUNG_DECON_H__
 #define ___SAMSUNG_DECON_H__
 #include "DeconCommonHeader.h"
-#define S3C_FB_MAX_WIN (16)
-#define MAX_DECON_WIN (16)
+#define S3C_FB_MAX_WIN (8)
+#define MAX_DECON_WIN (8)
 #define DECON_WIN_UPDATE_IDX MAX_DECON_WIN
 #define DECON_READBACK_IDX (MAX_DECON_WIN+1)
 #define DECON_WRITEBACK_IDX (MAX_DECON_WIN+1)
